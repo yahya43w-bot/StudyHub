@@ -1,0 +1,6 @@
+{
+  "name": "StudyHub – SSC & HSS Notes",
+  "description": "Complete curriculum-aligned SSC and HSS study platform with chapter-wise notes, formulas, numericals, interactive MCQs, past papers, English learning hub, offline PDFs, and an admin management portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
